@@ -1,0 +1,13 @@
+# Python virtual environment
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Model AI (jangan upload)
+.u2net/
+*.onnx
+
+# Environment settings
+.env
